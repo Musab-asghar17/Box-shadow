@@ -1,0 +1,69 @@
+/* .per {
+    border: 2px solid rgba(27, 81, 197, 0.982);
+    display: flex;
+    padding: 10px;
+    gap: 19px; 
+    float: left;   
+} */
+
+
+/* .box {
+  width: 150px;
+  padding: 20px;
+  margin: 10px;
+  background: #4da6ff;
+  color: white;
+}
+
+/* Float examples */
+/* .left {
+  float: left;
+}
+
+.right {
+  float: right;
+}  */
+
+
+/* .container {
+  width: 100%;
+}
+
+.sidebar {
+  width: 30%;
+  float: left;
+  background: #333;
+  color: white;
+  padding: 15px;
+}
+
+.content {
+  width: 70%;
+  float: left;
+  background: #eee;
+  padding: 15px;
+}
+
+/* Clear fix */
+
+
+/* .container::after {
+  content: "";
+  display: block;
+  clear: both;
+}  */
+
+
+.aza {
+  float: left;
+  margin: 10px;
+  width: 200px;
+}
+p{
+    text-align: center;
+    /* margin-bottom: 20%; */
+    padding: 8%;
+}
+
+
+
